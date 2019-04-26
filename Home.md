@@ -15,3 +15,23 @@ Hur man skriver funktionen för att göra en INSERT till databasen. Enligt w3sch
 ### Vad vill du lära dig mer om?
 XSS går att göra på många sätt. Hade varit intressant hur man göra det. 
 
+
+## 26 April
+
+### Vad har du gjort?
+Kompletteringsuppgift. Har fixat så att jag kan lägga till användare i databasen via min webbsida. 
+
+### Vad har du lärt dig?
+Mycket som fräschas upp. 
+
+Objektorienterad webbsida => använd en config.ru fil och kör 'bundle esec' i CLI. Därefter startar man appen med 'rackup' i CLI.
+
+Params är en grej. 
+
+Layout.erb fil är en grej där man kan skriva '<%= yield %>' för att få en sorts mall.
+
+### Vad förstod du inte / Vilka frågor har du inte fått svar på?
+Varför jag får felmeddelandet "database is locked" när jag försöker göra en SQL injection.
+
+### Vad vill du lära dig mer om?
+
