@@ -35,3 +35,16 @@ Varför jag får felmeddelandet "database is locked" när jag försöker göra e
 
 ### Vad vill du lära dig mer om?
 
+## 29 April
+
+### Vad har du gjort?
+Kompletteringsuppgift. Gjorde "klart" SQL-injection med en sqlite-databas, vilket inte var det jag skulle göra (SHIT!). Jag håller nu på att lära mig hur Postgresql fungerar, samt docker (HELVETE). Kul att lära sig nya grejer men det kom lite oförväntat. Nu är jag lite orolig över tidsbrist. 
+
+### Vad har du lärt dig?
+Vad docker är, lite hur docker fungerar. Still learning. 
+
+### Vad förstod du inte / Vilka frågor har du inte fått svar på?
+Många frågor kvar gällande Postgresql tillsammans med docker men förhoppningsvis så kommer det snart med hjälp av folk runt om. Just nu har jag fastnat på att skapa en tabell med en ruby-fil och populera den med data som jag sedan ska använda på sidan.
+
+### Vad vill du lära dig mer om?
+Hur Postgresql fungerar med docker. Det verkar smidigt när det väl fungerar, men tills dess så kommer jag ha huvudvärk av all ny information som tas in (YAY!).
