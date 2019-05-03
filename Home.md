@@ -24,7 +24,7 @@ Kompletteringsuppgift. Har fixat så att jag kan lägga till användare i databa
 ### Vad har du lärt dig?
 Mycket som fräschas upp. 
 
-Objektorienterad webbsida => använd en config.ru fil och kör 'bundle exec' i CLI. Därefter startar man appen med 'rackup' i CLI.
+Objektorienterad webbsida => använd en config.ru fil och kör 'bundle' och sedan 'bundle exec rackup' i CLI.
 
 Params är en grej. 
 
@@ -48,3 +48,16 @@ Många frågor kvar gällande Postgresql tillsammans med docker men förhoppning
 
 ### Vad vill du lära dig mer om?
 Hur Postgresql fungerar med docker. Det verkar smidigt när det väl fungerar, men tills dess så kommer jag ha huvudvärk av all ny information som tas in (YAY!).
+
+## 3 Maj
+
+### Vad har du gjort?
+Kompletteringsuppgift och presentation. Använder mig just nu av lokal postgres.
+
+### Vad har du lärt dig?
+
+
+### Vad förstod du inte / Vilka frågor har du inte fått svar på?
+Sitter just nu med ett felmeddelande när jag försöker göra något med databasen via min app. Felmeddelandet lyder "Sequel::DatabaseConnectionError - PG::ConnectionBad: FATAL:  role "postgres" does not exist".
+
+### Vad vill du lära dig mer om?
