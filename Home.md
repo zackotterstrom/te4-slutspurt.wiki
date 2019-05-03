@@ -52,7 +52,7 @@ Hur Postgresql fungerar med docker. Det verkar smidigt när det väl fungerar, m
 ## 3 Maj
 
 ### Vad har du gjort?
-Kompletteringsuppgift och presentation. Använder mig just nu av lokal postgres.
+Kompletteringsuppgift och presentation. Använder mig just nu av lokal postgres. Har nästan blivit klar med inledningen av min presentation också. 
 
 ### Vad har du lärt dig?
 
