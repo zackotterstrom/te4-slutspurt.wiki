@@ -24,7 +24,7 @@ Kompletteringsuppgift. Har fixat så att jag kan lägga till användare i databa
 ### Vad har du lärt dig?
 Mycket som fräschas upp. 
 
-Objektorienterad webbsida => använd en config.ru fil och kör 'bundle esec' i CLI. Därefter startar man appen med 'rackup' i CLI.
+Objektorienterad webbsida => använd en config.ru fil och kör 'bundle exec' i CLI. Därefter startar man appen med 'rackup' i CLI.
 
 Params är en grej. 
 
