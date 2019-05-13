@@ -61,3 +61,17 @@ Kompletteringsuppgift och presentation. Använder mig just nu av lokal postgres.
 Sitter just nu med ett felmeddelande när jag försöker göra något med databasen via min app. Felmeddelandet lyder "Sequel::DatabaseConnectionError - PG::ConnectionBad: FATAL:  role "postgres" does not exist".
 
 ### Vad vill du lära dig mer om?
+
+
+## 13 Maj
+
+### Vad har du gjort?
+Kompletteringsuppgift. Gjort om SQL injection med rätt databas. 
+
+### Vad har du lärt dig?
+Hashar. Och grejer. 
+
+### Vad förstod du inte / Vilka frågor har du inte fått svar på?
+
+
+### Vad vill du lära dig mer om?
