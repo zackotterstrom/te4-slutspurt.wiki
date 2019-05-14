@@ -75,3 +75,18 @@ Hashar. Och grejer.
 
 
 ### Vad vill du lära dig mer om?
+
+
+## 14 Maj
+
+### Vad har du gjort?
+Kompletteringsuppgift. Börjat med att göra ett kommentarsfält som är känslig för XSS.
+
+### Vad har du lärt dig?
+Syntax är ett helvete.
+
+### Vad förstod du inte / Vilka frågor har du inte fått svar på?
+Varför har jag inte rätt syntax? Jag vet att jag har missat något och att det är egentligen jag som är korkad, men tills dess så är det datorn som är korkad.  
+
+### Vad vill du lära dig mer om?
+erb. Vad det finns för funktioner man kan leka med. 
