@@ -90,3 +90,18 @@ Varför har jag inte rätt syntax? Jag vet att jag har missat något och att det
 
 ### Vad vill du lära dig mer om?
 erb. Vad det finns för funktioner man kan leka med. 
+
+
+## 15 Maj
+
+### Vad har du gjort?
+Kompletteringsuppgift. Jag har nu fixat kommentarsfält som är känslig för XSS. Jag har även börjat med det säkra kommentarsfältet med behöver hjälp med det.
+
+### Vad har du lärt dig?
+Håll koll på vilka variabler jag använder. Blivit duktigare på att felsöka och läsa felmeddelanden. 
+
+### Vad förstod du inte / Vilka frågor har du inte fått svar på?
+Jag förstår inte hur man kan skydda för XSS. Det finns några svar på stackoverflow som ger 3 lösningar som inte fungerar. Kanske för att det endast fungerar med Rails. Jag får förhoppningsvis svar på det imorgon. 
+
+### Vad vill du lära dig mer om?
+i18n, hur man inplementerar ORM. 
