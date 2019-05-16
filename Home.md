@@ -105,3 +105,18 @@ Jag förstår inte hur man kan skydda för XSS. Det finns några svar på stacko
 
 ### Vad vill du lära dig mer om?
 i18n, hur man inplementerar ORM. 
+
+
+## 16 Maj
+
+### Vad har du gjort?
+Kompletteringsuppgift. Jag har nu fixat kommentarsfält som är okänslig för XSS. Implementerat i18n på about sidan. Börjat med att göra ett custom ORM. 
+
+### Vad har du lärt dig?
+ORM är en väldigt bra grej. Även hur man implementerar i18n. 
+
+### Vad förstod du inte / Vilka frågor har du inte fått svar på?
+Mycket tankespridd med all ny information men jag får ge det tid för att det ska landa. 
+
+### Vad vill du lära dig mer om?
+ORM <3
