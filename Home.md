@@ -120,3 +120,18 @@ Mycket tankespridd med all ny information men jag får ge det tid för att det s
 
 ### Vad vill du lära dig mer om?
 ORM <3
+
+
+## 17 Maj
+
+### Vad har du gjort?
+Kompletteringsuppgift. Jag har fortsatt med att utveckla custom ORM. 
+
+### Vad har du lärt dig?
+Webbsidors egna sökfunktioner brukar vara kassa.
+
+### Vad förstod du inte / Vilka frågor har du inte fått svar på?
+När man använder en instans metod. 
+
+### Vad vill du lära dig mer om?
+Custom ORM. 
