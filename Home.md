@@ -135,3 +135,18 @@ När man använder en instans metod.
 
 ### Vad vill du lära dig mer om?
 Custom ORM. 
+
+
+## 22 Maj
+
+### Vad har du gjort?
+Kompletteringsuppgift. Jag har fortsatt med att utveckla custom ORM. Mer detaljerat har jag lyckats kunna outputta på sinatra-appen alla kommentarer som är lagrade i databasen. 
+
+### Vad har du lärt dig?
+Fått bättre grepp om hur ORM fungerar.
+
+### Vad förstod du inte / Vilka frågor har du inte fått svar på?
+När man använder en instans metod. 
+
+### Vad vill du lära dig mer om?
+Custom ORM. 
