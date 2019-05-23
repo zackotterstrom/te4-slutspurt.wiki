@@ -150,3 +150,17 @@ När man använder en instans metod.
 
 ### Vad vill du lära dig mer om?
 Custom ORM. 
+
+
+## 23 Maj
+
+### Vad har du gjort?
+Kompletteringsuppgift. Jag har fortsatt med att utveckla custom ORM. Jag är nära på att ha lagt till en generell insert-metod.
+
+### Vad har du lärt dig?
+Fått bättre grepp om hur ORM fungerar.
+
+### Vad förstod du inte / Vilka frågor har du inte fått svar på?
+
+### Vad vill du lära dig mer om?
+Custom ORM. 
